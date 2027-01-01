@@ -12,12 +12,12 @@
 }:
 buildGo126Module (finalAttrs: {
   pname = "px0";
-  version = "0.1.21";
+  version = "0.1.22";
   src = fetchFromGitHub {
     owner = "px0-ai";
     repo = "px0";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-rOWJV6kEMHjnC0mEOGUeoB0HPOWk1Tv9OMRnRNk2Qvk=";
+    hash = "sha256-lDCg0LtryBL+FInVOQBf7hyLabRfDZfXfvAkhY8JHoA=";
   };
   vendorHash = "sha256-GJAd0mo4s7ybFizzXvfT79CyDR/qC6BkbUtS/2y1XEI=";
   subPackages = [ "." ];
